@@ -1,7 +1,7 @@
 import spotCheck from "../../lib/spot-check";
-import { SpotCheck } from "../../lib/types";
+import { AccessibilityValiditySpotCheck } from "../../lib/types";
 
-const urlsToTest: SpotCheck[] = [
+const urlsToTest: AccessibilityValiditySpotCheck[] = [
   {
     url: "/",
     tags: ["@service:ds-frontend", "@service:ds-wagtail"],
@@ -76,7 +76,7 @@ const urlsToTest: SpotCheck[] = [
   },
 ];
 
-const devUrlsToTest: SpotCheck[] = [
+const devUrlsToTest: AccessibilityValiditySpotCheck[] = [
   { url: "/about-us/" },
   { url: "/about-us/our-role/" },
   { url: "/about-us/our-role/annual-report-and-accounts-202324/" },
