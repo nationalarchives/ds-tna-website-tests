@@ -1,11 +1,11 @@
 import { test, expect } from "@playwright/test";
 import validateHtml from "./validate-html";
-import { SpotCheck } from "./types";
+import { AccessibilityValiditySpotCheck } from "./types";
 import checkAccessibility from "./check-accessibility";
 
 const spotCheck: (
-  urls: SpotCheck[],
-  devUrls: SpotCheck[],
+  urls: AccessibilityValiditySpotCheck[],
+  devUrls: AccessibilityValiditySpotCheck[],
   globalTags: string[],
 ) => void = async (urls, devUrls, globalTags = []) => {
   test.describe("html validity and axe accessibility check", () => {
