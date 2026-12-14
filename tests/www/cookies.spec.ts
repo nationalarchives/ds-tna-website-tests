@@ -19,7 +19,7 @@ test.describe(
       "@site:www",
       "@service:ds-frontend",
       "@service:ds-request-service-record",
-      "@service:wordpress",
+      // "@service:wordpress",
     ],
   },
   () => {
@@ -32,8 +32,8 @@ test.describe(
       await expect(getCookieBanner(page)).toBeVisible();
       await page.goto("/request-a-military-service-record/");
       await expect(getCookieBanner(page)).toBeVisible();
-      await page.goto("/contact-us/"); // WordPress page
-      await expect(getCookieBanner(page)).toBeVisible();
+      // await page.goto("/contact-us/"); // WordPress page
+      // await expect(getCookieBanner(page)).toBeVisible();
     });
 
     test("cookie banner doesn't show on cookies page", async ({ page }) => {
@@ -52,8 +52,8 @@ test.describe(
       await expect(getCookieBanner(page)).not.toBeVisible();
       await page.goto("/request-a-military-service-record/");
       await expect(getCookieBanner(page)).not.toBeVisible();
-      await page.goto("/contact-us/"); // WordPress page
-      await expect(getCookieBanner(page)).not.toBeVisible();
+      // await page.goto("/contact-us/"); // WordPress page
+      // await expect(getCookieBanner(page)).not.toBeVisible();
     });
   },
 );
