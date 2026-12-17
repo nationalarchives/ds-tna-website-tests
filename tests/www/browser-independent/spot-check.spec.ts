@@ -74,6 +74,14 @@ const urlsToTest: AccessibilityValiditySpotCheck[] = [
     url: "/request-a-military-service-record/",
     tags: ["@service:ds-request-service-record"],
   },
+  {
+    url: "/search/",
+    tags: ["@service:ds-sitemap-search"],
+  },
+  {
+    url: "/search/?q=ufo",
+    tags: ["@service:ds-sitemap-search"],
+  },
 ];
 
 const devUrlsToTest: AccessibilityValiditySpotCheck[] = [
