@@ -6,14 +6,6 @@ const urlsToTest: AccessibilityValiditySpotCheck[] = [
     url: "/catalogue/",
     tags: ["@service:ds-catalogue"],
   },
-  {
-    url: "/search/",
-    tags: ["@service:ds-sitemap-search", "@wip"],
-  },
-  {
-    url: "/search/?q=ufo",
-    tags: ["@service:ds-sitemap-search", "@wip"],
-  },
 ];
 
 const devUrlsToTest: AccessibilityValiditySpotCheck[] = [

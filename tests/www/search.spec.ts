@@ -5,7 +5,7 @@ acceptAllCookies();
 
 test(
   "search for a page",
-  { tag: ["@site:beta", "@service:ds-sitemap-search", "@wip"] },
+  { tag: ["@site:www", "@service:ds-sitemap-search"] },
   async ({ page }) => {
     test.slow();
 
@@ -24,7 +24,7 @@ test(
 
     await expect(page).toHaveURL(/q=explore\+the\+collection/);
     await expect(page.getByRole("main")).toHaveText(
-      /Showing ([\d,]+)–([\d,]+) of ([\d,]+) results for\s+"(explore|the|collection)",\s+"(explore|the|collection)"\s+or\s+"(explore|the|collection)"/,
+      /Showing ([\d,]+)–([\d,]+) of ([\d,]+) results for\s+"(explore|collection)"\s+or\s+"(explore|collection)"/,
     );
     await expect(
       (await page.getByRole("article").all()).length,
@@ -32,7 +32,7 @@ test(
 
     await page.getByRole("link", { name: "Next page" }).click();
     await expect(page.getByRole("main")).toHaveText(
-      /Showing ([\d,]+)–([\d,]+) of ([\d,]+) results for\s+"(explore|the|collection)",\s+"(explore|the|collection)"\s+or\s+"(explore|the|collection)"/,
+      /Showing ([\d,]+)–([\d,]+) of ([\d,]+) results for\s+"(explore|collection)"\s+or\s+"(explore|collection)"/,
     );
     await expect(
       (await page.getByRole("article").all()).length,
